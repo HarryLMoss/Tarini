@@ -64,7 +64,6 @@ Tarini/
 │   └── DroneVoice.h/.cpp          ← Isolated DSP voice: additive synth + filter + LFO
 │
 └── Theory Files/
-    ├── Doctrine of Shruti.txt
     ├── Raga and Timings.xlsx
     ├── Research Links
     ├── Shruti-Nidarshanam-Sarana Chatushtaya.pdf
